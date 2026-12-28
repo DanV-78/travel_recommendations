@@ -18,7 +18,7 @@ nav {
     display: flex;
     margin-left: 60px;
     text-decoration: underline;
-    color: antiquewhite;
+    color: rgb(246, 243, 239);
   }
 
   nav ul {
@@ -33,6 +33,6 @@ nav {
   
   nav a {
     text-decoration: double;
-    color: #f0eaea;
+    color: rgb(246, 243, 239);
     font-weight: bold;
   }
