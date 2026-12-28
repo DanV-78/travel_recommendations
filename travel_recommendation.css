@@ -36,3 +36,12 @@ nav {
     color: rgb(246, 243, 239);
     font-weight: bold;
   }
+
+.background {
+  background-image: url("./landscape.jpg");
+  
+  background-position: center;
+  
+  
+  
+}
