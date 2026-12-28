@@ -1,0 +1,38 @@
+/* Basic CSS for the navigation bar */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background-color: #08aeae;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+  }
+  nav h1 {
+    padding: 2px;
+    display: flex;
+    margin-left: 60px;
+    text-decoration: underline;
+    color: antiquewhite;
+  }
+
+  nav ul {
+    list-style-type: none;
+    /* padding: 0; */
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 10px;
+  }
+  
+  nav a {
+    text-decoration: double;
+    color: #f0eaea;
+    font-weight: bold;
+  }
