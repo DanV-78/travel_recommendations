@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>DanTravels</title>
+        <link rel="stylesheet" href="./travel_recommendation.css">
+    </head>
+    <body class="picture">
+        <nav>
+            <div class="nav-brand">
+                <img src="train.png" alt="Dan Travels Logo" class="nav-icon">
+                <h1>DanTravels</h1>
+            </div>
+             <ul>
+                <li><a href="./travel_recommendation.html" id="home">Home</a></li>
+                <li><a href="./about_us.html" id="about">About Us</a></li>
+                <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                <li><input type="text" id="travelLocation" placeholder="Enter your dream destination"> </li>
+                <li><button id="btnSearch" onclick="searchRecommendations()">Search</button></li>
+                <li><button id="btnClear">Clear</button></li>
+            </ul>
+        </nav>
+        <div>
+            <h1 class="result">Search Results</h1>
+        </div>
+        
+        <div id="resultContainer" class="results-grid"></div>
+        <script src="./travel_recommendation.js"></script>
+    </body>
+    
+</html>
