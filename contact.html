@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>DanTravels</title>
+        <link rel="stylesheet" href="./travel_recommendation.css">
+    </head>
+    <body class="picture">
+        <nav>
+            <div class="nav-brand">
+                <img src="train.png" alt="Dan Travels Logo" class="nav-icon">
+                <h1>DanTravels</h1>
+            </div>
+             <ul>
+                <li><a href="./travel_recommendation.html" id="home">Home</a></li>
+                <li><a href="./about_us.html" id="about">About Us</a></li>
+                <li><a href="./contact.html" id="contact">Contact Us</a></li>
+                
+            </ul>
+        </nav>
+        <div>
+            <style>
+                h1{
+                    text-align: center;
+                    color: azure;
+                    font-weight: 600;
+                    margin-top: 5%;
+                    padding-bottom: 50px;
+                }
+            </style>
+            <h1 >Contact Us</h1>
+        </div>
+        <div class="formContact">
+            <form action="" method="get" class="formContact">
+                <label for="name">Enter your name:</label>
+                <input type="text" name="name" id="name" required />
+                <label for="email">Enter your email:</label>
+                <input type="email" id="email" name="email" required />
+                <label for="text">Message:</label>
+                <textarea for="text" name="message" id="message" rows="6" required></textarea>
+
+                <button type="submit" id="btnSubmit">Submit</button>
+            </form>
+            
+            
+        </div>
+    </body>
+    
+</html>
